@@ -74,17 +74,17 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/category/perles-de-rein" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-perles">
+                <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-perles">
                   Perles de Rein
                 </Link>
               </li>
               <li>
-                <Link href="/category/brumes" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-brumes">
+                <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-brumes">
                   Brumes Aromatiques
                 </Link>
               </li>
               <li>
-                <Link href="/category/encens" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-encens">
+                <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors" data-testid="link-footer-encens">
                   Encens Premium
                 </Link>
               </li>

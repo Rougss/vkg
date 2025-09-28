@@ -51,13 +51,13 @@ export default function NotFound() {
           <div className="mt-12 pt-8 border-t">
             <h2 className="font-semibold text-foreground mb-4">Pages populaires</h2>
             <div className="flex flex-col space-y-2 text-sm">
-              <Link href="/category/perles-de-rein" className="text-muted-foreground hover:text-primary transition-colors">
+              <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors">
                 Perles de Rein
               </Link>
-              <Link href="/category/brumes" className="text-muted-foreground hover:text-primary transition-colors">
+              <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors">
                 Brumes Aromatiques
               </Link>
-              <Link href="/category/encens" className="text-muted-foreground hover:text-primary transition-colors">
+              <Link href="/products" className="text-muted-foreground hover:text-primary transition-colors">
                 Encens Premium
               </Link>
               <Link href="/about" className="text-muted-foreground hover:text-primary transition-colors">

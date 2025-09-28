@@ -22,7 +22,7 @@ export default function CategoryShowcase() {
       name: "Perles de Rein",
       description: "Collection de perles traditionnelles en pierres naturelles pour la méditation et le bien-être spirituel",
       image: prayerBeadsImage,
-      href: "/category/perles-de-rein",
+      href: "/products",
       productsCount: 12
     },
     {
@@ -30,7 +30,7 @@ export default function CategoryShowcase() {
       name: "Brumes Aromatiques", 
       description: "Brumes aux huiles essentielles pures pour purifier l'air et créer une ambiance apaisante",
       image: mistBottleImage,
-      href: "/category/brumes",
+      href: "/products",
       productsCount: 8
     },
     {
@@ -38,7 +38,7 @@ export default function CategoryShowcase() {
       name: "Encens Premium",
       description: "Encens artisanaux aux parfums authentiques pour vos moments de détente et de méditation",
       image: incenseImage,
-      href: "/category/encens",
+      href: "/products",
       productsCount: 15
     }
   ];
