@@ -1,0 +1,175 @@
+/* =====================================================
+   PRODUCTS PAGE SPECIFIC STYLES
+   ===================================================== */
+
+.products-page {
+    padding: 2rem 0;
+    min-height: 70vh;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 1rem;
+}
+
+.page-description {
+    color: var(--muted-foreground);
+    font-size: 1.125rem;
+    max-width: 32rem;
+    margin: 0 auto;
+}
+
+/* =====================================================
+   FILTERS SECTION
+   ===================================================== */
+
+.products-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: var(--card);
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+}
+
+.filter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.filter-title {
+    font-weight: 600;
+    color: var(--foreground);
+    font-size: 1rem;
+    margin: 0;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-buttons .btn {
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    background-color: transparent;
+    color: var(--foreground);
+    transition: all 0.2s ease;
+}
+
+.filter-buttons .btn:hover {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+    border-color: var(--accent);
+}
+
+.filter-buttons .btn.active {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    border-color: var(--primary);
+}
+
+/* =====================================================
+   RESULTS INFO
+   ===================================================== */
+
+.results-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+}
+
+.results-count {
+    padding: 0.25rem 0.75rem;
+    background-color: var(--secondary);
+    color: var(--secondary-foreground);
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* =====================================================
+   NO PRODUCTS STATE
+   ===================================================== */
+
+.no-products {
+    text-align: center;
+    padding: 4rem 1rem;
+    color: var(--muted-foreground);
+    font-size: 1.125rem;
+}
+
+.no-products p {
+    margin: 0;
+}
+
+/* =====================================================
+   LOAD MORE SECTION
+   ===================================================== */
+
+.load-more-section {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN FOR PRODUCTS PAGE
+   ===================================================== */
+
+@media (min-width: 640px) {
+    .products-filters {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    
+    .filter-section {
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .filter-title {
+        white-space: nowrap;
+        margin-right: 0.5rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .products-page {
+        padding: 3rem 0;
+    }
+    
+    .filter-buttons {
+        gap: 0.75rem;
+    }
+    
+    .filter-buttons .btn {
+        padding: 0.625rem 1.25rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .products-filters {
+        padding: 2rem;
+    }
+    
+    .page-header {
+        margin-bottom: 4rem;
+    }
+}

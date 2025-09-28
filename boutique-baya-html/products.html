@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tous nos Produits - Boutique Baya</title>
+    <meta name="description" content="Explorez notre collection complète de perles de rein, brumes aromatiques et encens de qualité supérieure. Livraison gratuite dès 50€.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">B</div>
+                    <span class="logo-text">Boutique Baya</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="products.html" class="nav-link active">Produits</a>
+                    <a href="collections.html" class="nav-link">Collections</a>
+                    <a href="about.html" class="nav-link">À propos</a>
+                </nav>
+
+                <!-- Search Bar - Desktop -->
+                <form class="search-form" id="searchForm">
+                    <div class="search-input-wrapper">
+                        <i data-feather="search" class="search-icon"></i>
+                        <input type="search" placeholder="Rechercher des produits..." class="search-input" id="searchInput">
+                    </div>
+                </form>
+
+                <!-- Right Actions -->
+                <div class="header-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                        <i data-feather="moon" class="theme-icon"></i>
+                    </button>
+                    <button class="user-btn" aria-label="Mon compte">
+                        <i data-feather="user"></i>
+                    </button>
+                    <a href="cart.html" class="cart-btn" id="cartBtn">
+                        <i data-feather="shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <!-- Mobile Search -->
+                <form class="mobile-search">
+                    <div class="search-input-wrapper">
+                        <i data-feather="search" class="search-icon"></i>
+                        <input type="search" placeholder="Rechercher..." class="search-input">
+                    </div>
+                </form>
+                
+                <!-- Mobile Navigation -->
+                <nav class="nav-mobile">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="products.html" class="nav-link">Produits</a>
+                    <a href="collections.html" class="nav-link">Collections</a>
+                    <a href="about.html" class="nav-link">À propos</a>
+                    <a href="account.html" class="nav-link">Mon compte</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="products-page">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-title">Tous nos Produits</h1>
+                <p class="page-description">
+                    Explorez notre collection complète de produits de bien-être artisanaux
+                </p>
+            </div>
+
+            <!-- Filters and Search -->
+            <div class="products-filters">
+                <!-- Categories -->
+                <div class="filter-section">
+                    <h3 class="filter-title">Catégories</h3>
+                    <div class="filter-buttons">
+                        <button class="btn btn-outline category-filter active" data-category="all">
+                            Tous
+                        </button>
+                        <button class="btn btn-outline category-filter" data-category="Perles de Rein">
+                            Perles de Rein
+                        </button>
+                        <button class="btn btn-outline category-filter" data-category="Brumes">
+                            Brumes
+                        </button>
+                        <button class="btn btn-outline category-filter" data-category="Encens">
+                            Encens
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sorting -->
+                <div class="filter-section">
+                    <h3 class="filter-title">Trier par</h3>
+                    <div class="filter-buttons">
+                        <button class="btn btn-outline sort-button active" data-sort="name">
+                            Nom
+                        </button>
+                        <button class="btn btn-outline sort-button" data-sort="price-low">
+                            Prix ↑
+                        </button>
+                        <button class="btn btn-outline sort-button" data-sort="price-high">
+                            Prix ↓
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Count -->
+            <div class="results-info">
+                <span class="results-count" id="resultsCount">9 produits</span>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+
+            <!-- Load More (for future pagination) -->
+            <div class="load-more-section" style="display: none;">
+                <button class="btn btn-outline btn-large">
+                    Charger plus de produits
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand Section -->
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <div class="logo-icon">B</div>
+                            <span class="logo-text">Boutique Baya</span>
+                        </div>
+                        <p class="footer-description">
+                            Votre destination privilégiée pour des produits de bien-être authentiques et de qualité supérieure.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">📱</a>
+                            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                            <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Tous nos produits</a></li>
+                        <li><a href="products.html">Perles de Rein</a></li>
+                        <li><a href="products.html">Brumes Aromatiques</a></li>
+                        <li><a href="products.html">Encens Premium</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Nous contacter</a></li>
+                        <li><a href="shipping.html">Livraison & Retours</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="care-guide.html">Guide d'entretien</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Contact -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Restez connecté</h3>
+                    <p class="newsletter-description">
+                        Recevez nos dernières nouvelles et offres exclusives
+                    </p>
+                    
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Votre adresse email" class="newsletter-input" required>
+                        <button type="submit" class="btn btn-primary btn-small">S'abonner</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i data-feather="mail" class="contact-icon"></i>
+                            <span>contact@boutiquebaya.fr</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-feather="phone" class="contact-icon"></i>
+                            <span>+33 1 23 45 67 89</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-feather="map-pin" class="contact-icon"></i>
+                            <span>Paris, France</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <span>© 2024 Boutique Baya. Tous droits réservés.</span>
+                    </div>
+                    
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Confidentialité</a>
+                        <a href="terms.html">Conditions</a>
+                        <div class="made-with-love">
+                            <span>Fait avec</span>
+                            <span class="heart">❤️</span>
+                            <span>en France</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script>
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
